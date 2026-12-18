@@ -1,212 +1,78 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đặt mua - Ba Lô Mây Trắng</title>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            padding: 16px;
-            font-family: Arial, sans-serif;
-            line-height: 1.5;
-            color: #263238;
-            background-color: #f4f7f8;
-        }
-
-        header, nav, main, aside, footer {
-            max-width: 960px;
-            margin: 0 auto 14px;
-        }
-
-        header, main, aside, footer {
-            padding: 18px;
-            background-color: #ffffff;
-            border: 1px solid #dce4e8;
-            border-radius: 8px;
-        }
-
-        header h1 {
-            margin: 0 0 6px;
-            color: #245b75;
-        }
-
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 18px;
-            padding: 10px 4px;
-        }
-
-        nav a {
-            color: #245b75;
-            text-decoration: none;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        .bo-cuc {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) 250px;
-            gap: 14px;
-            max-width: 960px;
-            margin: 0 auto 14px;
-            align-items: start;
-        }
-
-        main, aside {
-            margin: 0;
-        }
-
-        h2 {
-            margin-top: 0;
-            color: #245b75;
-        }
-
-        form > label {
-            display: block;
-            margin-top: 12px;
-            font-weight: bold;
-        }
-
-        input[type="text"],
-        input[type="email"],
-        input[type="password"],
-        input[type="tel"],
-        input[type="number"],
-        input[type="date"],
-        select,
-        textarea {
-            width: 100%;
-            margin-top: 5px;
-            padding: 10px;
-            border: 1px solid #b8c7ce;
-            border-radius: 5px;
-            font: inherit;
-        }
-
-        .lua-chon {
-            margin: 16px 0;
-            padding: 0;
-        }
-
-        .lua-chon label {
-            display: inline-block;
-            margin: 5px 14px 5px 0;
-            font-weight: normal;
-        }
-
-        .lua-chon input {
-            margin-right: 5px;
-        }
-
-        textarea {
-            resize: vertical;
-        }
-
-        .nut-bam {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 18px;
-        }
-
-        button {
-            padding: 10px 18px;
-            border: 0;
-            border-radius: 5px;
-            font: inherit;
-            cursor: pointer;
-        }
-
-        button[type="submit"] {
-            color: #ffffff;
-            background-color: #246b8a;
-        }
-
-        button[type="reset"] {
-            color: #263238;
-            background-color: #e4eaed;
-        }
-
-        footer {
-            text-align: center;
-        }
-
-        @media (max-width: 600px) {
-            body {
-                padding: 10px;
-            }
-
-            .bo-cuc {
-                grid-template-columns: 1fr;
-            }
-
-            header, main, aside, footer {
-                padding: 14px;
-            }
-        }
-    </style>
-</head>
-<body>
+    <title>Đặt hàng Ba Lô Mây Trắng</title>
+  </head>
+  <body>
     <header>
-        <h1>Ba Lô Mây Trắng</h1>
-        <p>Đặt mua ba lô trực tuyến nhanh chóng và thuận tiện.</p>
+      <p>Ba Lô Mây Trắng</p>
+      <nav>
+        <ul>
+          <li><a href="#san-pham">Sản phẩm</a></li>
+          <li><a href="#dat-mua">Đặt mua</a></li>
+          <li><a href="#luu-y">Lưu ý giao hàng</a></li>
+        </ul>
+      </nav>
     </header>
-
-    <nav>
-        <a href="#gioi-thieu">Giới thiệu</a>
-        <a href="#dat-hang">Đặt hàng</a>
-    </nav>
-
-    <div class="bo-cuc">
-        <main id="dat-hang">
-            <h2>Biểu mẫu đặt mua</h2>
-            <p>Vui lòng điền thông tin và chọn các mục phù hợp để đặt hàng.</p>
-
-            <form action="/dat-mua" method="post">
-                <label for="ho-ten">Họ tên</label>
-                <input type="text" id="ho-ten" name="ho_ten">
-
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email">
-
-                <label for="mat-khau">Mật khẩu</label>
-                <input type="password" id="mat-khau" name="mat_khau">
-
-                <label for="so-dien-thoai">Số điện thoại</label>
-                <input type="tel" id="so-dien-thoai" name="so_dien_thoai">
-
-                <label for="so-luong">Số lượng</label>
-                <input type="number" id="so-luong" name="so_luong">
-
-                <label for="ngay-nhan-hang">Ngày nhận hàng</label>
-                <input type="date" id="ngay-nhan-hang" name="ngay_nhan_hang">
-
-                <p class="lua-chon">
-                    <strong>Phương thức thanh toán:</strong><br>
+    <main>
+      <h1>Cổng đăng ký và đặt hàng trực tuyến</h1>
+      <p>Tạo tài khoản và đặt ba lô trong một lần gửi. Cửa hàng gọi điện xác nhận đơn trong một ngày làm việc.</p>
+      <section id="san-pham">
+        <h2>Sản phẩm</h2>
+        <article>
+          <h3>Ba lô Mây 20</h3>
+          <p>Ba lô vải dung tích 20 lít, chống nước nhẹ, có ngăn riêng cho máy tính xách tay 15,6 inch.</p>
+          <p>Giá bán: 320.000 đồng.</p>
+        </article>
+      </section>
+      <section id="dat-mua">
+        <h2>Đăng ký và đặt mua</h2>
+        <p>Điền thông tin tài khoản và đơn hàng, rồi bấm Đặt mua.</p>
+        <form action="/dat-mua" method="post">
+          <p>
+            <label for="ho-ten">Họ tên</label>
+            <input type="text" id="ho-ten" name="ho_ten">
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+          </p>
+          <p>
+            <label for="mat-khau">Mật khẩu</label>
+            <input type="password" id="mat-khau" name="mat_khau">
+          </p>
+          <p>
+            <label for="so-dien-thoai">Số điện thoại</label>
+            <input type="tel" id="so-dien-thoai" name="so_dien_thoai">
+          </p>
+          <p>
+            <label for="so-luong">Số lượng</label>
+            <input type="number" id="so-luong" name="so_luong">
+          </p>
+          <p>
+            <label for="ngay-nhan">Ngày nhận hàng</label>
+            <input type="date" id="ngay-nhan" name="ngay_nhan">
+          </p>
+          
+                    <p>Phương thức thanh toán:
                     <input type="radio" id="tien-mat" name="thanh_toan" value="tien_mat">
-                    <label for="tien-mat">Trả tiền mặt khi nhận hàng</label><br>
+                    <label for="tien-mat">Trả tiền mặt khi nhận hàng</label>
                     <input type="radio" id="chuyen-khoan" name="thanh_toan" value="chuyen_khoan">
                     <label for="chuyen-khoan">Chuyển khoản trước khi giao</label>
-                </p>
-
-                <p class="lua-chon">
-                    <strong>Dịch vụ kèm theo:</strong><br>
+         </p>
+          
+                   <p>Dịch vụ kèm theo:
                     <input type="checkbox" id="theu-ten" name="dich_vu" value="theu_ten">
-                    <label for="theu-ten">Thêu tên lên ba lô (thêm 30.000 đồng)</label><br>
+                    <label for="theu-ten">Thêu tên lên ba lô (thêm 30.000 đồng)</label>
                     <input type="checkbox" id="goi-qua" name="dich_vu" value="goi_qua">
-                    <label for="goi-qua">Gói quà (thêm 10.000 đồng)</label><br>
+                    <label for="goi-qua">Gói quà (thêm 10.000 đồng)</label>
                     <input type="checkbox" id="ao-trum" name="dich_vu" value="ao_trum">
                     <label for="ao-trum">Kèm áo mưa trùm ba lô (thêm 25.000 đồng)</label>
-                </p>
-
+                   </p>
+                    
+            
                 <label for="tinh-thanh">Tỉnh thành</label>
                 <select id="tinh-thanh" name="tinh_thanh">
                     <option value="ha_noi">Hà Nội</option>
@@ -216,26 +82,27 @@
                     <option value="ho_chi_minh">Thành phố Hồ Chí Minh</option>
                     <option value="can_tho">Cần Thơ</option>
                 </select>
+       <p>
+  <label for="ghi-chu">Ghi chú giao hàng</label>
+  <textarea id="ghi-chu" name="ghi_chu"></textarea>
+</p>
 
-                <label for="ghi-chu">Ghi chú giao hàng</label>
-                <textarea id="ghi-chu" name="ghi_chu" rows="4"></textarea>
-
-                <div class="nut-bam">
-                    <button type="submit">Đặt mua</button>
-                    <button type="reset">Nhập lại</button>
-                </div>
-            </form>
-        </main>
-
-        <aside id="gioi-thieu">
-            <h2>Thông tin cửa hàng</h2>
-            <p>Ba Lô Mây Trắng nhận đơn đặt mua ba lô và các dịch vụ đi kèm.</p>
-            <p>Hãy kiểm tra thông tin trước khi bấm nút Đặt mua.</p>
-        </aside>
-    </div>
-
+          <button type="submit">Đặt mua</button>
+          <button type="reset">Nhập lại</button>
+        </form>
+      </section>
+    </main>
+    <aside id="luu-y">
+      <h2>Lưu ý giao hàng</h2>
+      <ul>
+        <li>Giao trong giờ hành chính, từ thứ Hai đến thứ Bảy.</li>
+        <li>Thêu tên cần thêm 2 ngày làm việc.</li>
+        <li>Đổi trả trong 7 ngày nếu ba lô còn nguyên nhãn.</li>
+      </ul>
+    </aside>
     <footer>
-        <p>Ba Lô Mây Trắng</p>
+      <p>Ba Lô Mây Trắng là cửa hàng hư cấu của bài thực hành.</p>
+      <p>Hỗ trợ đơn hàng từ 8 giờ đến 17 giờ, thứ Hai đến thứ Bảy.</p>
     </footer>
-</body>
+  </body>
 </html>
